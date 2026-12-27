@@ -6,7 +6,7 @@
 
 <br>
 
-> **Building scalable backend systems with Spring Boot, engineering AI-driven data solutions, and solving complex algorithmic challenges through consistency, discipline, and continuous learning. 🚀**
+> **Building scalable backend systems with Spring Boot, engineering AI-driven data solutions, and solving complex algorithmic challenges through consistency, discipline, and continuous learning.  🚀**
 
 <br>
 <p>
