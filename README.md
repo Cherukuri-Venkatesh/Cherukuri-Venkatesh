@@ -2,15 +2,15 @@
 
 <h1>👋 Hi, I'm Cherukuri Venkatesh</h1>
 
-<h3>Java Backend Developer • Data Science & Engineering for AI • Problem Solver</h3>
+<h3>CS Undergraduate • Data Engineering & Backend Developer • Problem Solver</h3>
 
 <br>
 
-> **Building scalable backend systems with Spring Boot, engineering AI-driven data solutions, and solving complex algorithmic challenges through consistency, discipline, and continuous learning. 🚀**
+> **Building scalable backend applications with Spring Boot, engineering end-to-end Medallion ETL pipelines with PySpark & Delta Lake, and solving algorithmic challenges through consistency, discipline, and continuous learning. 🚀**
 
 <br>
 <p>
-  <a href="mailto:venkateshcherukuri91@gmail.com">
+  <a href="mailto:2400032597cse1@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 
@@ -22,11 +22,11 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
- 
+  <!--
   <a href="https://cherukuri-venkatesh.github.io/dev-portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  
+  -->
 
 </p>
 
@@ -36,23 +36,22 @@
 
 ## 💫 About Me
 
-I'm a **Computer Science & Engineering (Honors)** student specializing in **Data Science & Engineering for Artificial Intelligence**, driven by a passion for building scalable backend systems, engineering intelligent data solutions, and solving complex algorithmic challenges.
+I'm a **Bachelor of Technology in Computer Science & Engineering** undergraduate (`CGPA: 9.67`, Expected May 2028) at **KL University, Andhra Pradesh**, with strong foundations in **Data Structures and Algorithms, OOP, Python, and SQL**.
 
-I believe that great software is built on **strong fundamentals, disciplined execution, and continuous learning**. My journey is focused on mastering the technologies that power modern data-driven applications—from backend architecture and high-performance databases to cloud platforms and AI-enabled systems.
+I believe great software is built on **strong fundamentals, disciplined execution, and continuous learning**. My work focuses on building clean **backend applications and RESTful APIs** alongside **end-to-end Medallion ETL pipelines** and cloud data infrastructure.
 
-Rather than simply learning frameworks, I strive to understand **how large-scale software is designed, optimized, and deployed**. Every project I build is an opportunity to write cleaner code, improve system design skills, and become a better engineer.
+Rather than just memorizing tools, I focus on understanding **how reliable data pipelines and backend systems are designed, validated, and deployed** across real-world projects.
 
 ---
 
 ## 🚀 Current Focus
 
-- 🧩 Strengthening **Data Structures & Algorithms** through consistent problem solving.
-- ☕ Building scalable backend applications using **Java, Spring Boot, REST APIs, and PostgreSQL**.
-- 🐍 Advancing my expertise in **Python** and modern libraries for **Data Analysis, Data Engineering, and AI workflows**.
-- 🗄️ Deepening my knowledge of **SQL**, database design, query optimization, and data modeling.
-- ☁️ Gaining hands-on experience with **AWS** and **Microsoft Azure** to build cloud-native applications.
-- 🌍 Exploring emerging technologies with curiosity, adaptability, and an open mindset to build the future.
-- 💪 Believing that consistency, discipline, and continuous learning are the foundations of becoming an exceptional software engineer.
+- 🧩 Strengthening **Data Structures & Algorithms (DSA)** and **OOP** through regular problem solving on LeetCode.
+- ⚙️ Building scalable backend applications and **RESTful APIs** using **Spring Boot, Spring Security, JWT, and MySQL**.
+- 🧱 Expanding proficiency in **PySpark, Azure Databricks, Delta Lake, and Unity Catalog** for structured **ETL pipelines**.
+- 🗄️ Deepening my knowledge of **SQL**, relational databases (**MySQL, PostgreSQL**), and data governance.
+- ☁️ Building hands-on proficiency across **Microsoft Azure, AWS, and Docker**.
+- 🤝 Collaborating and managing clean repositories using **Git and GitHub**.
 
 ---
 
@@ -62,87 +61,81 @@ Rather than simply learning frameworks, I strive to understand **how large-scale
 
 ## 🛠 Tech Stack
 
-### ☕ Backend Development
-
-<p>
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JPA-Hibernate-59666C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-</p>
-
-### 💻 Programming Languages
+### 💻 Programming Languages & Core CS
 
 <p>
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<!--  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/> -->
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java_(Basics)-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DSA_%26_OOP-1F2937?style=for-the-badge"/>
 </p>
 
-### 🗄️ Databases & Data Engineering
+### 🧱 Data Engineering
 
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure_Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Unity_Catalog_Volumes-1B3139?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Delta_Lake-00ADD8?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ETL-0F766E?style=for-the-badge"/>
+</p>
+
+### ☕ Backend Frameworks
+
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RESTful_APIs-009688?style=for-the-badge"/>
+</p>
+
+### 🗄️ Databases
+
+<p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-### 📊 Data Science & AI
+### ☁️ Cloud & Tools
 
 <p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-</p>
-
-### ☁️ Cloud & DevOps
-
-<p>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
   <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white"/>
-</p>
-
-### 🌐 Frontend Development
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Framework7-EE350F?style=for-the-badge&logo=framework7&logoColor=white"/>
-</p>
-
-
-### 🛠 Developer Ecosystem
-
-<p>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/>
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
 </p>
+
+---
+
+## 📌 Featured Projects
+
+### 1. [E-Commerce Medallion ETL Pipeline](https://github.com/Cherukuri-Venkatesh/Ecommerce-Medallion-ETL-Pipeline)
+`Python` • `PySpark` • `Azure Databricks` • `Unity Catalog Volumes` • `Delta Lake` • `SQL`
+
+- Built an end-to-end ETL pipeline using Python, PySpark, Azure Databricks, and Unity Catalog Volumes to process **1M+ e-commerce records** across customers, orders, products, payments, and transactions.
+- Implemented **Medallion Architecture** (`Bronze`, `Silver`, `Gold`) with **Delta Lake** and **Unity Catalog** for structured storage and data governance.
+- Cleaned duplicate records, handled null values, joined tables via PySpark and SQL, created Gold sales analytics tables, and configured incremental loading.
+- Automated job execution via **Databricks Workflows** with schema and null validation checks.
+
+### 2. [Aayush Smart Healthcare Platform](https://github.com/Cherukuri-Venkatesh/AAYUSH-SMART-HEALTHCARE)
+`Java 21` • `Spring Boot` • `Spring Data JPA` • `React` • `MySQL` • `Spring Security` • `JWT` • `WebRTC`
+
+- Built a healthcare platform using **Spring Boot** across **4 dashboards** to connect patients, doctors, admins, and rural primary health centers.
+- Developed a doctor schedule upload and appointment management system with automatic slot generation, queue tracking, and online/in-clinic bookings secured with **Spring Security** and **JWT** role-based access control.
+- Created an Electronic Health Records module for medical history, digital prescriptions, and downloadable lab reports.
+- Implemented a custom translation engine supporting **8 Indian languages** along with **WebRTC** video consultations.
+
+---
+
+## 📜 Certifications
+
+- **Microsoft Azure Administrator Associate (AZ-104)**
+- **Microsoft Azure Fundamentals (AZ-900)**
+- **ServiceNow Certified Implementation Specialist – Data Foundations (CMDB & CSDM)**
+- **GitHub Foundations (GH-100)**
+- **GitHub Copilot (GH-300)**
 
 ---
 
@@ -176,10 +169,8 @@ Rather than simply learning frameworks, I strive to understand **how large-scale
 
 ## 🏆 Achievements & Highlights
 
-- 🏅 Solved **1000+ coding problems on CodeChef**, earning a **2★ Programmer** rating through consistent competitive programming and advanced algorithmic problem solving.
-- 🚀 Participated in **Smart India Hackathon (2×)**, **Adobe India Hackathon**, and **Flipkart GRID**, contributing to innovative solutions in national-level software engineering and innovation competitions.
-- 👥 Demonstrated **leadership** across academic projects and hackathons by driving collaboration, taking technical ownership, and delivering high-quality solutions in team-oriented environments.
-- 🌱 Driven by **consistency, discipline, resilience, adaptability, and lifelong learning**, with a passion for solving complex problems, building scalable software, and exploring emerging technologies.
+- 🚀 Led teams across **3+ national-level hackathons** and **5+ academic hackathons** to strengthen team collaboration, communication, and leadership skills.
+- 💻 Maintained active development and coding consistency through **GitHub** (`823` contributions across `64` repositories) and regular algorithmic problem-solving on **LeetCode**.
 
 ---
 
@@ -237,6 +228,7 @@ Rather than simply learning frameworks, I strive to understand **how large-scale
 
 </td>
 
+</tr>
 </table>
 
 
@@ -262,4 +254,3 @@ Rather than simply learning frameworks, I strive to understand **how large-scale
 </div>
 
 ---
-
